@@ -1,5 +1,5 @@
 import Navbar from "@/components/navbar";
-import { ExternalLink } from "lucide-react";
+// import { ExternalLink } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { DetailedProjectCard } from "@/components/detailed-project-card";
 import { useNavigate } from "react-router-dom";
