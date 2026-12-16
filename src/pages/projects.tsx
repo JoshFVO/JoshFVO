@@ -15,18 +15,18 @@ const PROJECTS = [
         dates: "July 2025 – October 2025",
         tags: ["SwiftUI", "Firebase", "MapKit", "CoreLocation", "iOS"],
         image: "",
-        links: [
-            // {
-            //     icon: <Github className="w-3 h-3" />,
-            //     type: "Source",
-            //     href: "https://github.com/JoshFVO"
-            // },
-            {
-                icon: <ExternalLink className="w-3 h-3" />,
-                type: "App Site",
-                href: "https://romonashomecare.com/app-support"
-            }
-        ],
+        // links: [
+        //     // {
+        //     //     icon: <Github className="w-3 h-3" />,
+        //     //     type: "Source",
+        //     //     href: "https://github.com/JoshFVO"
+        //     // },
+        //     {
+        //         icon: <ExternalLink className="w-3 h-3" />,
+        //         type: "App Site",
+        //         href: "https://romonashomecare.com/app-support"
+        //     }
+        // ],
         features: [
             "Five core modules: Scheduling, Residents, Employees, Financials, Clock-In",
             "Role-based authentication and dual UIs",
@@ -45,18 +45,18 @@ const PROJECTS = [
         dates: "July 2024 – July 2025",
         tags: ["React", "TypeScript", "AWS Amplify", "Stripe", "GraphQL"],
         image: "",
-        links: [
-            // {
-            //     icon: <Github className="w-3 h-3" />,
-            //     type: "Source",
-            //     href: "https://github.com/JoshFVO"
-            // },
-            {
-                icon: <ExternalLink className="w-3 h-3" />,
-                type: "Live Site",
-                href: "https://referred.fyi"
-            }
-        ],
+        // links: [
+        //     // {
+        //     //     icon: <Github className="w-3 h-3" />,
+        //     //     type: "Source",
+        //     //     href: "https://github.com/JoshFVO"
+        //     // },
+        //     {
+        //         icon: <ExternalLink className="w-3 h-3" />,
+        //         type: "Live Site",
+        //         href: "https://referred.fyi"
+        //     }
+        // ],
         features: [
             "Eight core features: Job Posting, Messaging, Payments, Analytics, and more",
             "AWS Lambda backend with 9+ functions (Stripe, SES, OpenAI, Calendly OAuth)",

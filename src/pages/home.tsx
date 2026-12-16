@@ -103,7 +103,20 @@ export default function Home() {
                 <div className="pt-[96px] grid grid-cols-1 lg:grid-cols-2 gap-[64px]">
                     <BlurFade>
                         <div className="text-[24px] font-[600]">Work Experience</div>
-
+                        <div className="flex flex-row justify-between items-center py-[16px]">
+                            <div className="flex flex-row">
+                                <div>
+                                    <img src="/Comptroller.jpeg" alt="NYS Comptroller" className="w-[48px] h-[48px] object-cover rounded-full mr-[16px]" />
+                                </div>
+                                <div>
+                                    <div className="font-[500]">Office of the New York State Comptroller</div>
+                                    <div className="text-[14px] font-[300]">Software Developer II</div>
+                                </div>
+                            </div>
+                            <div className="text-gray-600 font-[300]">
+                                December 2025 - Now
+                            </div>
+                        </div>
                         <div className="flex flex-row justify-between items-center py-[16px]">
                             <div className="flex flex-row">
                                 <div>
@@ -191,7 +204,7 @@ export default function Home() {
                                     tags={project.technologies}
                                     image={project.image}
                                     video={project.video}
-                                    links={project.links}
+                                    // links={project.links}
                                 />
                             </BlurFade>
                         ))}
